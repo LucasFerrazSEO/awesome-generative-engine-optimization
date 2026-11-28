@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # Awesome Generative Engine Optimization
 
@@ -31,6 +31,8 @@ seção. Nomes de páginas e de artigos ficam no idioma original.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Metodologia](#metodologia)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -164,6 +166,24 @@ primárias: documentação oficial das empresas, padrões publicados, artigos
 acadêmicos, repositórios de código aberto com licença declarada e
 conjuntos de dados com fonte pública. As descrições são originais e
 resumem a fonte em uma linha.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
+- [SEO vs AEO vs GEO qual a diferença e o que contratar](https://lucasferrazseo.com/blog/seo-estrategico/seo-aeo-geo/) (artigo do blog da Lucas Ferraz SEO): o que muda entre ranquear no Google, virar resposta e ser citado pela IA.
+- [AIO é GEO? O que a sigla AIO quer dizer em 2026](https://lucasferraz.com/blog/aio-e-geo/) (artigo no lucasferraz.com): se AIO e GEO são a mesma coisa e os diferentes significados de AIO.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools): Lista conferida de ferramentas de SEO gratuitas e de código aberto por tarefa, com licença e limites.
+- [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol): Protocolo aberto e reproduzível para medir citação e recomendação de marca nas superfícies de busca com IA.
+- [a-empresa-que-a-ia-recomenda](https://github.com/LucasFerrazSEO/a-empresa-que-a-ia-recomenda): Materiais de apoio do livro *A Empresa que a IA Recomenda*: checklists, llms.txt, robots.txt e JSON-LD.
+- [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists): 20 checklists verificáveis (307 itens) para criar e manter sites, cada item ligado à documentação primária.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (busca e treinamento) com verificador de robots.txt.
 
 ## Como contribuir
 
