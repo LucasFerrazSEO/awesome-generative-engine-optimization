@@ -87,7 +87,7 @@ nombres están traducidos aquí.
 Estas herramientas fueron escritas por el autor de esta lista y se incluyen
 aquí por transparencia. Todas tienen licencia MIT.
 
-- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list) - Lista versionada de crawlers de búsqueda y de entrenamiento de IA con un verificador que compara el robots.txt de un sitio con ella. Del autor, 2026.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list) - Lista versionada de crawlers de búsqueda y de entrenamiento de IA con un verificador que compara el robots.txt de un sitio con ella. Del autor, 2026. ORCID: [0009-0004-1265-7226](https://orcid.org/0009-0004-1265-7226).
 - [ai-crawler-log-parser](https://github.com/LucasFerrazSEO/ai-crawler-log-parser) - Clasifica los accesos del log del servidor por bot de IA conocido para mostrar qué crawlers visitan realmente un sitio. Del autor, 2026.
 - [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check) - Puntúa la preparación técnica de un sitio para la búsqueda con IA, de llms.txt a las reglas para bots de IA y el marcado de entidad. Del autor, 2026.
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report) - Informa las sesiones y conversiones de GA4 que vienen de asistentes de IA, agrupadas por referrer real. Del autor, 2026.

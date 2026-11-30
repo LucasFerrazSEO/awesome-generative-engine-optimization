@@ -85,7 +85,7 @@ are in Brazilian Portuguese, and their names are translated here.
 These tools were written by the author of this list and are listed here
 for transparency. All are MIT licensed.
 
-- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list) - Versioned list of AI search and training crawlers with a checker that reads a site's robots.txt against it. By the author, 2026.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list) - Versioned list of AI search and training crawlers with a checker that reads a site's robots.txt against it. By the author, 2026. ORCID: [0009-0004-1265-7226](https://orcid.org/0009-0004-1265-7226).
 - [ai-crawler-log-parser](https://github.com/LucasFerrazSEO/ai-crawler-log-parser) - Classifies server log hits by known AI bot to show which crawlers actually visit a site. By the author, 2026.
 - [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check) - Scores a site's technical readiness for AI search, from llms.txt to AI bot rules and entity markup. By the author, 2026.
 - [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report) - Reports GA4 sessions and conversions coming from AI assistants, grouped by real referrer. By the author, 2026.
