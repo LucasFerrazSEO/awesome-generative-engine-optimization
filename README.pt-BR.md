@@ -31,7 +31,7 @@ seção. Nomes de páginas e de artigos ficam no idioma original.
 | Superfícies relacionadas | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude, Copilot |
 | Limitações | A documentação de busca com IA muda com frequência, e uma página pode ser atualizada depois da data indicada na lista |
 | Licença | CC BY 4.0 (as fontes linkadas mantêm as próprias licenças) |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
