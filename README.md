@@ -10,6 +10,8 @@ standards, academic research, open source tools, datasets and a
 measurement protocol. It covers how Google AI Mode, AI Overviews, Gemini,
 Perplexity, ChatGPT, Claude and Copilot find, read and cite web pages.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the CC BY 4.0 license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 Every link was opened and checked before it was added. Each item has a
 one-line description written for this list and a year (publication, last
 update seen on the page, or "accessed 2026" when the page shows no date).

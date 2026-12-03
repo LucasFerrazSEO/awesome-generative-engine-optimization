@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: dataset
+title: "awesome-generative-engine-optimization"
+abstract: "Awesome Generative Engine Optimization (GEO): curated list of verified primary sources on AI search, with AI crawler docs, standards, research papers, tools and datasets for Google AI Mode, ChatGPT, Perplexity and Claude."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: CC-BY-4.0
+repository-code: "https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization"
+url: "https://lucasferrazseo.com/glossario/geo/"
+keywords:
+  - ai-crawlers
+  - ai-overviews
+  - ai-search
+  - awesome
+  - awesome-list
+  - generative-engine-optimization
+  - geo
+  - llms-txt
+  - rag
+  - research-papers
+  - seo
+  - structured-data

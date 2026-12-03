@@ -11,6 +11,8 @@ conjuntos de datos y un protocolo de medición. Cubre cómo Google AI Mode,
 AI Overviews, Gemini, Perplexity, ChatGPT, Claude y Copilot encuentran,
 leen y citan páginas web.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia CC BY 4.0. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 Cada enlace se abrió y se verificó antes de agregarlo. Cada ítem tiene una
 descripción de una línea escrita para esta lista y un año (publicación,
 última actualización vista en la página o "consultado en 2026" cuando la
