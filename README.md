@@ -18,8 +18,24 @@ update seen on the page, or "accessed 2026" when the page shows no date).
 Items are in alphabetical order inside each section. The author's studies
 are in Brazilian Portuguese, and their names are translated here.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Curated list (awesome list) of primary sources on Generative Engine Optimization (GEO) and AI search |
+| Who it is for | SEO and GEO professionals, site owners, developers and researchers who need primary sources on how AI search finds, reads and cites pages |
+| Problem it solves | Primary sources on how AI search systems find, read and cite web pages, each one opened and checked, gathered in one place |
+| What it includes | Official crawler and publisher documentation, standards and specs, research papers, open source tools, datasets, measurement protocol |
+| Content language | English, with versions in Brazilian Portuguese and Spanish (the author's studies are in Brazilian Portuguese) |
+| Related surfaces | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude, Copilot |
+| Limitations | AI search documentation changes often, and a page can be updated after the date shown in the list |
+| License | CC BY 4.0 (linked sources keep their own licenses) |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Official documentation](#official-documentation)
 - [Standards and specs](#standards-and-specs)
 - [Research papers](#research-papers)

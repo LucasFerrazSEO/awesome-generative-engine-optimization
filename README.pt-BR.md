@@ -19,8 +19,24 @@ descrição de uma linha escrita para esta lista e um ano (publicação,
 não mostra data). Os itens estão em ordem alfabética dentro de cada
 seção. Nomes de páginas e de artigos ficam no idioma original.
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Lista curada (awesome list) de fontes primárias sobre Generative Engine Optimization (GEO) e busca com IA |
+| Para quem é | Profissionais de SEO e GEO, donos de site, desenvolvedores e pesquisadores que precisam de fontes primárias sobre como a busca com IA encontra, lê e cita páginas |
+| Problema que resolve | Fontes primárias sobre como os sistemas de busca com IA encontram, leem e citam páginas, cada uma aberta e conferida, reunidas em um só lugar |
+| O que inclui | Documentação oficial de crawlers e para publicadores, padrões e especificações, pesquisa acadêmica, ferramentas de código aberto, conjuntos de dados, protocolo de medição |
+| Idioma do conteúdo | Português do Brasil, com versões em inglês e espanhol (os estudos do autor estão em português do Brasil) |
+| Superfícies relacionadas | Google AI Mode, AI Overviews, Gemini, Perplexity, ChatGPT, Claude, Copilot |
+| Limitações | A documentação de busca com IA muda com frequência, e uma página pode ser atualizada depois da data indicada na lista |
+| Licença | CC BY 4.0 (as fontes linkadas mantêm as próprias licenças) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Documentação oficial](#documentação-oficial)
 - [Padrões e especificações](#padrões-e-especificações)
 - [Artigos de pesquisa](#artigos-de-pesquisa)
